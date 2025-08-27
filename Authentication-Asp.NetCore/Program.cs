@@ -52,8 +52,6 @@ builder.Services.AddCors(options =>
 
 });
 
-builder.Services.AddScoped<ICartService, CartManager>();
-builder.Services.AddScoped<ICartRepository, EfCartRepository>();
 
 var app = builder.Build();
 
